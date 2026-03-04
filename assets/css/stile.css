@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+}
+header{
+    text-align: center;
+}
+header img{
+    width: 10em;
+}
+header hr{
+    border-top: 1px solid #fef2d2;
+    margin-bottom: 0;
+}
+header p{
+    background-color: #fdfbf1;
+    padding: 0.8em;
+    margin-top: 0;
+    color: #00796f ;
+}
+main,footer{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#title{
+    text-align: center;
+}
+figure{
+    margin: 0;
+}
+figure img{
+    width: 100%;
+    border-radius: 1em;
+    margin: 0;
+}
+figure figcaption{
+    text-align: center;
+    color: rgb(139, 139, 139);
+}
+#featured-in{
+    margin-bottom: 0;
+    padding: 0;color: rgb(150, 0, 0);
+}
+#main-link{
+    border-left: 3px solid #fef2d2;
+    padding-left: 1em;
+}
+
+main hr{
+    border-top: 1px solid #f1fcfb;
+    margin-bottom: 0;
+}
+a{
+    color: #00796f;
+}
+ol li{
+    font-weight: bold;
+}
+ol p{font-weight: normal;}
